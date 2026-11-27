@@ -447,6 +447,6 @@ window.MANADENS_DATA = {
     { rank: 18, agency: "Try (inkl. fd. Abby World)", points: 27, wins: 0, podiums: 0 },
     { rank: 20, agency: "Stendahls", points: 24, wins: 0, podiums: 0 }
   ],
-  lastUpdated: "2026-11-26",
+  lastUpdated: "2026-11-27",
   note: "Ställningen uppdateras efter varje månads bedömning. Besök resume.se för senaste resultat."
 };
