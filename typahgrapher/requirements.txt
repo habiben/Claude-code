@@ -1,0 +1,10 @@
+fonttools[woff]>=4.60
+skia-pathops>=0.8
+numpy>=1.26
+fastapi>=0.110
+uvicorn>=0.29
+python-multipart>=0.0.9
+uharfbuzz>=0.40
+opentype-sanitizer>=9.1
+pytest>=8
+httpx>=0.27
