@@ -371,7 +371,7 @@ window.MANADENS_DATA = {
       deadlineInfo: "november-omgången",
       nextDeadline: "2026-11-30",
       winnerRound: "Oktober",
-      topList: [{ rank: 1, agency: "Qvennerstedt Eghammer Malm / Newland" }, { rank: 2, agency: "Unionen Inhouse" }, { rank: 3, agency: "Try" }]
+      topList: [{ rank: 1, agency: "Rocket-Science" }, { rank: 2, agency: "Kontiki" }, { rank: 3, agency: "Åkestam Holst" }]
     },
     {
       id: "hantverk",
@@ -426,7 +426,7 @@ window.MANADENS_DATA = {
     description: "Poäng per placering: 1:a = 5p, 2:a = 3p, 3:a = 1p. Totalställningen summeras över årets alla omgångar."
   },
   leaderboard: [
-    { rank: 1, agency: "Åkestam Holst", points: 465, wins: 0, podiums: 2 },
+    { rank: 1, agency: "Åkestam Holst", points: 474, wins: 0, podiums: 3 },
     { rank: 2, agency: "Nord", points: 405, wins: 0, podiums: 2 },
     { rank: 3, agency: "Forsman & Bodenfors", points: 399, wins: 1, podiums: 1 },
     { rank: 4, agency: "Glam", points: 189, wins: 2, podiums: 3 },
@@ -436,17 +436,17 @@ window.MANADENS_DATA = {
     { rank: 8, agency: "BBDO Nordics", points: 99, wins: 0, podiums: 0 },
     { rank: 9, agency: "Knak", points: 90, wins: 0, podiums: 0 },
     { rank: 9, agency: "Markus Reklambyrå", points: 90, wins: 1, podiums: 1 },
-    { rank: 11, agency: "Newland", points: 69, wins: 0, podiums: 0 },
-    { rank: 12, agency: "Differ Agency", points: 57, wins: 0, podiums: 0 },
-    { rank: 13, agency: "Kontiki", points: 48, wins: 0, podiums: 0 },
-    { rank: 13, agency: "Rio Pictures", points: 48, wins: 0, podiums: 0 },
-    { rank: 15, agency: "Tommy & Christian", points: 45, wins: 0, podiums: 0 },
-    { rank: 15, agency: "Apoteket Creative Studio", points: 45, wins: 0, podiums: 0 },
-    { rank: 15, agency: "Uncut", points: 45, wins: 0, podiums: 0 },
-    { rank: 18, agency: "Kid collective", points: 27, wins: 0, podiums: 0 },
-    { rank: 18, agency: "Try (inkl. fd. Abby World)", points: 27, wins: 0, podiums: 0 },
-    { rank: 20, agency: "Stendahls", points: 24, wins: 0, podiums: 0 }
+    { rank: 11, agency: "Kontiki", points: 72, wins: 0, podiums: 1 },
+    { rank: 12, agency: "Newland", points: 69, wins: 0, podiums: 0 },
+    { rank: 13, agency: "Differ Agency", points: 57, wins: 0, podiums: 0 },
+    { rank: 14, agency: "Rocket-Science", points: 54, wins: 1, podiums: 1 },
+    { rank: 15, agency: "Kontiki", points: 48, wins: 0, podiums: 1 },
+    { rank: 15, agency: "Rio Pictures", points: 48, wins: 0, podiums: 0 },
+    { rank: 17, agency: "Tommy & Christian", points: 45, wins: 0, podiums: 0 },
+    { rank: 17, agency: "Apoteket Creative Studio", points: 45, wins: 0, podiums: 0 },
+    { rank: 17, agency: "Uncut", points: 45, wins: 0, podiums: 0 },
+    { rank: 20, agency: "Kid collective", points: 27, wins: 0, podiums: 0 }
   ],
-  lastUpdated: "2026-12-16",
+  lastUpdated: "2026-12-17",
   note: "Ställningen uppdateras efter varje månads bedömning. Besök resume.se för senaste resultat."
 };
