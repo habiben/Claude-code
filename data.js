@@ -447,6 +447,6 @@ window.MANADENS_DATA = {
     { rank: 17, agency: "Uncut", points: 45, wins: 0, podiums: 0 },
     { rank: 20, agency: "Kid collective", points: 27, wins: 0, podiums: 0 }
   ],
-  lastUpdated: "2026-12-18",
+  lastUpdated: "2026-12-19",
   note: "Ställningen uppdateras efter varje månads bedömning. Besök resume.se för senaste resultat."
 };
