@@ -389,7 +389,7 @@ window.MANADENS_DATA = {
       deadlineInfo: "oktober-omgången",
       nextDeadline: "2026-10-29",
       winnerRound: "September",
-      topList: [{ rank: 1, agency: "Glam" }, { rank: 2, agency: "Wenderfalck" }, { rank: 3, agency: "Glam" }]
+      topList: [{ rank: 1, agency: "BBDO Nordics" }, { rank: 2, agency: "Forsman & Bodenfors" }, { rank: 3, agency: "Åkestam Holst" }]
     },
     {
       id: "politik",
@@ -426,14 +426,14 @@ window.MANADENS_DATA = {
     description: "Poäng per placering: 1:a = 5p, 2:a = 3p, 3:a = 1p. Totalställningen summeras över årets alla omgångar."
   },
   leaderboard: [
-    { rank: 1, agency: "Åkestam Holst", points: 474, wins: 0, podiums: 3 },
-    { rank: 2, agency: "Nord", points: 405, wins: 0, podiums: 2 },
-    { rank: 3, agency: "Forsman & Bodenfors", points: 399, wins: 1, podiums: 1 },
-    { rank: 4, agency: "Glam", points: 189, wins: 2, podiums: 3 },
+    { rank: 1, agency: "Åkestam Holst", points: 483, wins: 0, podiums: 4 },
+    { rank: 2, agency: "Forsman & Bodenfors", points: 423, wins: 1, podiums: 2 },
+    { rank: 3, agency: "Nord", points: 405, wins: 0, podiums: 2 },
+    { rank: 4, agency: "Glam", points: 189, wins: 1, podiums: 1 },
     { rank: 5, agency: "Volvo Cars inhouse", points: 159, wins: 0, podiums: 0 },
-    { rank: 6, agency: "Save Our Souls", points: 132, wins: 0, podiums: 0 },
-    { rank: 7, agency: "Qvennerstedt Eghammer Malm", points: 114, wins: 0, podiums: 0 },
-    { rank: 8, agency: "BBDO Nordics", points: 99, wins: 0, podiums: 0 },
+    { rank: 6, agency: "BBDO Nordics", points: 144, wins: 1, podiums: 1 },
+    { rank: 7, agency: "Save Our Souls", points: 132, wins: 0, podiums: 0 },
+    { rank: 8, agency: "Qvennerstedt Eghammer Malm", points: 114, wins: 0, podiums: 0 },
     { rank: 9, agency: "Knak", points: 90, wins: 0, podiums: 0 },
     { rank: 9, agency: "Markus Reklambyrå", points: 90, wins: 1, podiums: 1 },
     { rank: 11, agency: "Kontiki", points: 72, wins: 0, podiums: 1 },
@@ -447,6 +447,6 @@ window.MANADENS_DATA = {
     { rank: 17, agency: "Uncut", points: 45, wins: 0, podiums: 0 },
     { rank: 20, agency: "Kid collective", points: 27, wins: 0, podiums: 0 }
   ],
-  lastUpdated: "2026-12-20",
+  lastUpdated: "2026-12-21",
   note: "Ställningen uppdateras efter varje månads bedömning. Besök resume.se för senaste resultat."
 };
