@@ -368,27 +368,27 @@ window.MANADENS_DATA = {
       id: "film",
       name: "Månadens Film",
       description: "Bästa reklamfilm – TV, online, sociala medier",
-      deadlineInfo: "november-omgången",
-      nextDeadline: "2026-11-30",
-      winnerRound: "Oktober",
+      deadlineInfo: "december-januari-omgången",
+      nextDeadline: "2027-01-29",
+      winnerRound: "",
       topList: [{ rank: 1, agency: "Rocket-Science" }, { rank: 2, agency: "Kontiki" }, { rank: 3, agency: "Åkestam Holst" }]
     },
     {
       id: "hantverk",
       name: "Månadens Hantverk",
       description: "Bästa hantverk – craft, produktion, utförande",
-      deadlineInfo: "september-november-omgången",
-      nextDeadline: "2026-11-30",
-      winnerRound: "Maj - Augusti",
+      deadlineInfo: "december-januari-omgången",
+      nextDeadline: "2027-01-29",
+      winnerRound: "",
       topList: [{ rank: 1, agency: "Markus Reklambyrå" }, { rank: 2, agency: "Åkestam Holst" }, { rank: 3, agency: "Gärde Design Studio" }]
     },
     {
       id: "ide",
       name: "Månadens Idé",
       description: "Bästa kreativa idé – oavsett kanal eller format",
-      deadlineInfo: "oktober-omgången",
-      nextDeadline: "2026-10-29",
-      winnerRound: "September",
+      deadlineInfo: "december-januari-omgången",
+      nextDeadline: "2027-01-29",
+      winnerRound: "",
       topList: [{ rank: 1, agency: "BBDO Nordics" }, { rank: 2, agency: "Forsman & Bodenfors" }, { rank: 3, agency: "Åkestam Holst" }]
     },
     {
@@ -404,18 +404,18 @@ window.MANADENS_DATA = {
       id: "print",
       name: "Månadens Print",
       description: "Bästa tryckta annons – tidningar, magasin",
-      deadlineInfo: "september-november-omgången",
-      nextDeadline: "2026-11-30",
-      winnerRound: "Maj - Augusti",
+      deadlineInfo: "december-januari-omgången",
+      nextDeadline: "2027-01-29",
+      winnerRound: "",
       topList: [{ rank: 1, agency: "Glam" }, { rank: 2, agency: "Nord" }, { rank: 3, agency: "Abby World" }]
     },
     {
       id: "utomhus",
       name: "Månadens Utomhus",
       description: "Bästa utomhusreklam – affischer, DOOH, installationer",
-      deadlineInfo: "september-november-omgången",
-      nextDeadline: "2026-11-30",
-      winnerRound: "Maj - Augusti",
+      deadlineInfo: "december-januari-omgången",
+      nextDeadline: "2027-01-29",
+      winnerRound: "",
       topList: [{ rank: 1, agency: "Forsman & Bodenfors" }, { rank: 2, agency: "Nord" }, { rank: 3, agency: "Åkestam Holst" }]
     }
   ],
@@ -447,6 +447,6 @@ window.MANADENS_DATA = {
     { rank: 17, agency: "Uncut", points: 45, wins: 0, podiums: 0 },
     { rank: 20, agency: "Kid collective", points: 27, wins: 0, podiums: 0 }
   ],
-  lastUpdated: "2026-12-31",
+  lastUpdated: "2027-01-01",
   note: "Ställningen uppdateras efter varje månads bedömning. Besök resume.se för senaste resultat."
 };
